@@ -94,9 +94,15 @@ npx skills add kepano/obsidian-skills
 # 说明：pptx 一般为 Claude Code 内置，不需要额外安装
 ```
 
-### 2. 确认技能已加载
+### 2. 克隆项目到本地，用 vibe coding 工具打开
 
-本技能文件位于项目根目录的 `.claude/skills/course-builder/SKILL.md`，AI agent 在该项目目录运行时自动发现。非 Claude Code 的工具，可将 skill 目录复制或链接到对应工具的 skill 路径（如 `~/.opencode/skills/`、`~/.trae/skills/`）。
+```bash
+git clone https://github.com/sakura-zero1/course-builder.git
+```
+
+把克隆下来的 `course-builder` 文件夹用你的 vibe coding 工具（Claude Code、OpenCode、Trae 等）打开，进入项目目录即可。技能文件放在 `.claude/skills/course-builder/SKILL.md`，AI agent 会自动发现并加载。如果用的是不识别 `.claude/` 目录的工具，把 skill 目录复制到对应工具的路径即可（如 `~/.opencode/skills/`、`~/.trae/skills/`）。
+
+没有其他配置，打开就能用。
 
 ### 3. 触发技能
 

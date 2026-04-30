@@ -92,9 +92,13 @@ npx skills add https://github.com/lewislulu/html-ppt-skill
 npx skills add kepano/obsidian-skills
 ```
 
-### 2. Verify the skill is active
+### 2. Clone and open the project
 
-The skill is auto-discovered from `.claude/skills/course-builder/SKILL.md` when your AI agent runs in this project directory. For non-Claude-Code tools, point your agent's skill/instruction directory to this file, or copy it to the appropriate location (e.g., `~/.opencode/skills/`, `~/.trae/skills/`).
+```bash
+git clone https://github.com/sakura-zero1/course-builder.git
+```
+
+Open the cloned `course-builder` folder in your vibe coding tool (Claude Code, OpenCode, Trae, etc.). That's it — the skill is auto-discovered from `.claude/skills/course-builder/SKILL.md` and ready to use. For non-Claude-Code tools that don't auto-detect `.claude/`, copy or link the skill to the appropriate location (e.g., `~/.opencode/skills/`, `~/.trae/skills/`).
 
 ### 3. Trigger the skill
 
