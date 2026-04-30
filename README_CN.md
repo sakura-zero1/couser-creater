@@ -6,7 +6,7 @@
 
 ## 这是什么
 
-Course Builder 是一个 Claude Code 技能（skill），把"找资料→整知识→写微课脚本→做PPT"整条链路自动化了。你说一句"帮我找xxx的资料做成课件"，它就会：
+Course Builder 是一个 AI agent 技能（skill），把"找资料→整知识→写微课脚本→做PPT"整条链路自动化了。适用于 Claude Code、OpenCode、Trae 等支持 skill/指令文件的 vibe coding 工具。你说一句"帮我找xxx的资料做成课件"，它就会：
 
 1. **收集知识** —— 网上搜 + 本地 raw/ 和 wiki/ 文件夹内搜，整理成结构化 md 存入 `raw/`
 2. **融合到wiki** —— 新知识与已有知识体系合并，建立 Obsidian 双向 `[[链接]]`
@@ -63,11 +63,11 @@ Course Builder 是一个 Claude Code 技能（skill），把"找资料→整知�
 
 ### 需要安装的配套技能
 
-以下技能需要在 Claude Code 中安装，才能使用完整流程：
+以下技能需要在你的 AI Coding Agent 中安装，才能使用完整流程：
 
 | 技能 | 用途 | 安装命令 |
 |------|------|---------|
-| **pptx** | 生成可编辑的 `.pptx` PowerPoint 文件 | Claude Code 已内置（属于 `anthropics/skills`）。如缺失：`/plugin install document-skills@anthropic-agent-skills` |
+| **pptx** | 生成可编辑的 `.pptx` PowerPoint 文件 | Claude Code 内置。OpenCode/Trae 等可通过 `npx skills add anthropics/skills` 安装 |
 | **html-ppt-skill** | 生成基于HTML的网页演示文稿（36套主题、31种布局、演讲者模式） | `npx skills add https://github.com/lewislulu/html-ppt-skill` |
 | **obsidian-skills** | Obsidian 格式的 markdown 编辑、wikilink、CLI操作（包含5个子技能） | `npx skills add kepano/obsidian-skills` |
 
@@ -76,7 +76,7 @@ Course Builder 是一个 Claude Code 技能（skill），把"找资料→整知�
 ### 无需其他依赖
 
 - 不需要额外的 Python 包、Node.js 模块或运行时环境
-- 在 Claude Code 中装好上述技能即可直接使用
+- 在任何支持 skill/指令文件的 AI Coding Agent 中均可运行（Claude Code、OpenCode、Trae 等）
 
 ---
 
@@ -96,7 +96,7 @@ npx skills add kepano/obsidian-skills
 
 ### 2. 确认技能已加载
 
-本技能文件位于项目根目录的 `.claude/skills/course-builder/SKILL.md`，Claude Code 在该项目目录运行时自动发现。
+本技能文件位于项目根目录的 `.claude/skills/course-builder/SKILL.md`，AI agent 在该项目目录运行时自动发现。非 Claude Code 的工具，可将 skill 目录复制或链接到对应工具的 skill 路径（如 `~/.opencode/skills/`、`~/.trae/skills/`）。
 
 ### 3. 触发技能
 

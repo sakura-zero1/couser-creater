@@ -6,7 +6,7 @@
 
 ## What It Does
 
-Course Builder is a Claude Code skill that automates the entire journey from raw knowledge to finished courseware. You provide a topic (e.g., "distribution network fault handling"), and it:
+Course Builder is an AI agent skill that automates the entire journey from raw knowledge to finished courseware. It works with Claude Code, OpenCode, Trae, and other vibe coding tools that support skills/instructions files. You provide a topic (e.g., "distribution network fault handling"), and it:
 
 1. **Collects knowledge** — searches the web + local files, organizes into structured markdown files in `raw/`
 2. **Integrates into wiki** — merges new knowledge into the Obsidian wiki with bidirectional `[[wikilinks]]`
@@ -63,11 +63,11 @@ Course Builder is a Claude Code skill that automates the entire journey from raw
 
 ### Required Skills
 
-These skills must be installed in Claude Code for the full workflow:
+These companion skills must be installed in your AI coding agent for the full workflow:
 
 | Skill | Purpose | Install Command |
 |-------|---------|-----------------|
-| **pptx** | Generate editable `.pptx` PowerPoint files | Built-in with Claude Code (part of `anthropics/skills`). If missing: `/plugin install document-skills@anthropic-agent-skills` |
+| **pptx** | Generate editable `.pptx` PowerPoint files | Built-in with Claude Code. Also available via `npx skills add anthropics/skills` for OpenCode/Trae. |
 | **html-ppt-skill** | Generate HTML-based web presentations (36 themes, 31 layouts, presenter mode) | `npx skills add https://github.com/lewislulu/html-ppt-skill` |
 | **obsidian-skills** | Obsidian markdown editing, wikilinks, CLI operations | `npx skills add kepano/obsidian-skills` |
 
@@ -76,7 +76,7 @@ These skills must be installed in Claude Code for the full workflow:
 ### No Other Dependencies
 
 - No Python packages, Node.js modules, or other runtime dependencies
-- Works entirely within Claude Code with the above skills installed
+- Works with any AI coding agent that supports skill/instruction files (Claude Code, OpenCode, Trae, etc.)
 
 ---
 
@@ -94,7 +94,7 @@ npx skills add kepano/obsidian-skills
 
 ### 2. Verify the skill is active
 
-The skill is auto-discovered from `.claude/skills/course-builder/SKILL.md` when Claude Code runs in this project directory.
+The skill is auto-discovered from `.claude/skills/course-builder/SKILL.md` when your AI agent runs in this project directory. For non-Claude-Code tools, point your agent's skill/instruction directory to this file, or copy it to the appropriate location (e.g., `~/.opencode/skills/`, `~/.trae/skills/`).
 
 ### 3. Trigger the skill
 
