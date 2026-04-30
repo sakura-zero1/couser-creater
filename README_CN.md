@@ -104,6 +104,8 @@ git clone https://github.com/sakura-zero1/course-builder.git
 
 没有其他配置，打开就能用。
 
+> **推荐搭配 Obsidian 使用：** 把本项目文件夹用 [Obsidian](https://obsidian.md) 打开为一个 vault。`wiki/` 里的知识条目都用了 `[[双向链接]]`，Obsidian 的关系图谱和反向链接面板能让你直观地浏览不断增长的知识网络，体验极佳。
+
 ### 3. 触发技能
 
 直接说类似下面的话即可触发：

@@ -100,6 +100,8 @@ git clone https://github.com/sakura-zero1/course-builder.git
 
 Open the cloned `course-builder` folder in your vibe coding tool (Claude Code, OpenCode, Trae, etc.). That's it — the skill is auto-discovered from `.claude/skills/course-builder/SKILL.md` and ready to use. For non-Claude-Code tools that don't auto-detect `.claude/`, copy or link the skill to the appropriate location (e.g., `~/.opencode/skills/`, `~/.trae/skills/`).
 
+> **Pro tip:** Open this project folder as an [Obsidian](https://obsidian.md) vault. The `wiki/` folder uses `[[bidirectional wikilinks]]`, and Obsidian's graph view and backlink panel make navigating your growing knowledge base a delight.
+
 ### 3. Trigger the skill
 
 Say something like:
