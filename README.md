@@ -27,6 +27,8 @@ Course Builder is an AI agent skill that automates the entire journey from raw k
 
 ## Project Structure
 
+> **Note:** The `raw/` and `wiki/` folders come pre-populated with sample knowledge about power grid operations (distribution network fault handling, summer peak load management, etc.). Feel free to **clear them out** and replace with your own domain knowledge — that's exactly how you build your own knowledge base and courseware system from scratch.
+
 ```
 课件制作/
 ├── .claude/skills/course-builder/   # ← This skill
